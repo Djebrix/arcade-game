@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>LUMEN DRIFT — arcade</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04060f; height: 100%; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: "Segoe UI", Verdana, sans-serif; color: #cfe8ff;
+  }
+  #wrap { width: min(1280px, 100vw, calc((100vh - 44px) * 1.6)); }
+  canvas {
+    display: block; width: 100%; height: auto; background: #050914;
+    border: 2px solid #1e3a5f; box-sizing: border-box; cursor: crosshair;
+  }
+  #help {
+    width: 100%; box-sizing: border-box; padding: 8px 12px; font-size: 14px;
+    color: #8fb8dd; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px;
+  }
+  #help b { color: #ffe9a8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="help">
+    <span><b>WASD / arrows</b> fly &nbsp;·&nbsp; <b>mouse aim + click</b> or <b>Space</b> shoot</span>
+    <span><b>Enter</b> start &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart</span>
+    <span>Collect lumen shards · graze rocks for near-miss bonus · chain pickups to raise the combo</span>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
